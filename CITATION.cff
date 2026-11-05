@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the relevant publication listed in references.bib when using this research."
+title: "Charging Demand Prediction"
+type: software
+authors:
+  - family-names: Ye
+    given-names: Liqi
+repository-code: "https://github.com/Kisen7/Charging-Demand-Prediction"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Peng
+      given-names: Yutong
+    - family-names: Ye
+      given-names: Liqi
+    - family-names: Ouyang
+      given-names: Wenrui
+    - family-names: Xi
+      given-names: Qi
+    - family-names: Wang
+      given-names: Jing
+    - family-names: Wang
+      given-names: Xiaolin
+  title: "A Comprehensive Framework for Adaptive Electric Vehicle Charging Station Siting and Sizing Based on Transferable Spatio-Temporal Demand Prediction"
+  journal: "IEEE Access"
+  volume: 13
+  start: 109752
+  end: 109770
+  year: 2025
+  doi: "10.1109/ACCESS.2025.3582530"
